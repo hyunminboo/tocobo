@@ -1,0 +1,111 @@
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.collection-inner {
+  text-align: center;
+  position: relative;
+
+  h2.tit {
+    color: var(--primary);
+  }
+
+  p.txt {
+    margin-top: 1.7rem;
+    font-size: 1.9rem;
+    color: var(--secondary);
+  }
+
+  .collection-slider {
+    margin-top: 6.8rem;
+
+    .info-tit {
+      display: inline-flex;
+      height: 4rem;
+      align-items: center;
+      justify-content: center;
+      padding: 0 2rem;
+      border: 0.1rem solid var(--secondary);
+      border-radius: 4rem;
+      color: var(--secondary);
+      font-size: 1.3rem;
+    }
+
+    .name {
+      margin: 2rem 0 1.3rem;
+      font-size: 2rem;
+      color: var(--text);
+      font-family: 'Source Serif Pro', serif;
+    }
+
+    .k-name {
+      color: var(--text);
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+
+    .img-wrap {
+      width: 36rem;
+      height: 36rem;
+      overflow: hidden;
+      border-radius: 1rem;
+      background-color: #fff;
+      margin: 2.5rem auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+
+      img {
+        width: 110%;
+        display: block;
+        animation: floating 2s linear infinite;
+      }
+    }
+
+    .swiper-pagination {
+      position: static;
+      margin: 4.8rem auto 0;
+      width: 95%;
+      background-color: var(--bg);
+      height: 0.2rem;
+      .swiper-pagination-progressbar-fill {
+        background-color: var(--secondary);
+      }
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 0;
+      display: block;
+      .info-tit, .name, .k-name {
+        font-size: initial; 
+      }
+    }
+  }
+
+  .prev, .next {
+    position: absolute;
+    top: calc(50% + 5.3rem);
+    z-index: 10;
+    width: 3.5rem;
+    height: 6.7rem;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    font-size: 0;
+    text-indent: -9999px;
+    overflow: hidden;
+  }
+
+  .prev { left: -4.5rem; background-image: url(/img/pd_slide_arrow_prev.svg); }
+  .next { right: -4.5rem; background-image: url(/img/pd_slide_arrow_next.svg); }
+}

@@ -4,6 +4,8 @@ header{
     width: 100%;
     z-index: 5;
     height: 10.5rem;
+    transition: all .3s;
+
     .inner {
         max-width: 160rem;
         display: flex;

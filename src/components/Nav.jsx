@@ -1,7 +1,6 @@
 import React from 'react'
 import { headerData } from '../util/header'
 import { useSmoothScroll } from '../hooks/useSmoothScroll'
-
 const Nav = () => {
     const navLinks = headerData.menus
     const scrollTo = useSmoothScroll()

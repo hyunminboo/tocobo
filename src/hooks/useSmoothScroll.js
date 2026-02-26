@@ -17,4 +17,3 @@ export const useSmoothScroll = () => {
 
   return scrollTo
 }
-
